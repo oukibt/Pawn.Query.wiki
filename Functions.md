@@ -4,6 +4,14 @@
 native EnableHookQuery(Query_HookType: Type, bool: enable);
 ```
 
+Arguments:
+```pawn
+Query_HookType: // Type - The query type for setting the interception
+bool: enable // true to start interception, false to complete interception
+```
+
+<br>
+
 Allows to start hooking one of the available query.
 
 ---
