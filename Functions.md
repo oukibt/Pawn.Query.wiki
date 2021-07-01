@@ -52,4 +52,4 @@ With this function you can send detailed players data.
 native SendPing(bool: send);
 ```
 
-With this function you can pause sending pingю
+With this function you can pause sending ping.
